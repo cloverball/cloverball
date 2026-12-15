@@ -100,12 +100,20 @@
                 <span class="inline-block w-2.5 h-2.5 rounded-full bg-amberGlow animate-pulse"></span>
                 <span class="font-display font-bold tracking-widest text-lg text-white">CLOVERBALL</span>
             </a>
-            <nav class="flex items-center space-x-4 sm:space-x-6 font-mono text-xs uppercase tracking-wider">
+            <nav class="flex items-center space-x-3 sm:space-x-5 font-mono text-xs uppercase tracking-wider">
                 <a href="#estratto" class="text-slate-300 hover:text-amberGlow transition">Primi Capitoli</a>
                 <a href="#autore" class="text-slate-300 hover:text-amberGlow transition hidden sm:inline">Identità Autore</a>
-                <a href="#acquista" class="bg-amberCore hover:bg-amberGlow text-white font-semibold px-4 py-2 rounded-lg transition shadow-lg shadow-amberCore/20">
-                    Acquista
-                </a>
+                <div class="flex items-center gap-2">
+                    <a href="#acquista" class="bg-amberCore hover:bg-amberGlow text-white font-semibold px-4 py-2 rounded-lg transition shadow-lg shadow-amberCore/20">
+                        Acquista
+                    </a>
+                    <a href="mailto:cloverball@proton.me" aria-label="Invia un'email a cloverball@proton.me" title="Scrivi a cloverball@proton.me"
+                       class="inline-flex items-center justify-center p-2 rounded-lg bg-surface hover:bg-slate-800 text-slate-300 hover:text-amberGlow border border-white/10 transition">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                        </svg>
+                    </a>
+                </div>
             </nav>
         </div>
     </header>
@@ -309,7 +317,7 @@
                     <!-- Interactive "Inspect Metadata" Clue Button -->
                     <div class="mt-6 pt-5 border-t border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                         <button onclick="revealAuthorClue()" id="clue-btn" class="inline-flex items-center justify-center gap-2 font-mono text-xs uppercase tracking-wider px-4 py-2.5 rounded-lg bg-night hover:bg-amberCore/20 text-amberGlow border border-amberCore/40 transition">
-                            <span>Ispeziona Metadati del Manoscritto</span>
+                            <span>Ispeziona Metadati</span>
                         </button>
                         <span class="font-mono text-xs text-slate-500">Nessun dato personale registrato negli archivi del Satellite.</span>
                     </div>
@@ -331,7 +339,11 @@
     <footer class="border-t border-white/10 py-8 bg-night font-mono text-xs text-slate-500">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
             <div>CLOVERBALL — Edizione Indipendente</div>
-            <div>Disponibile su Amazon &amp; Kindle Unlimited</div>
+            <div class="flex items-center gap-3">
+                <a href="mailto:cloverball@proton.me" class="hover:text-amberGlow transition">cloverball@proton.me</a>
+                <span>•</span>
+                <span>Disponibile su Amazon &amp; Kindle Unlimited</span>
+            </div>
         </div>
     </footer>
 
@@ -473,7 +485,7 @@ Quando arrivò all’astrostazione del Satellite, l’incontro non era ancora te
 Quando erano arrivati l’agente Angela Kreuzmann e il reo confesso Davor Bratovic, aveva inserito nel computer tutte le informazioni relative all’incidente; si era così definitivamente innescata la Procedura per Eventi Altamente Improbabili, ed era stata automaticamente indetta una riunione d’emergenza nel giro di un’ora. Nell’attesa aveva interrogato Bratovic, poi si era confrontato con l’agente Kreuzmann; infine li aveva congedati e si era scaldato un tramezzino.
 I monitor iniziarono ad accendersi e, uno alla volta, apparvero i volti di cinque persone a Conrad sconosciute.
 Il più anziano del gruppo prese la parola. Il mezzo busto che appariva sullo schermo era quello di un uomo sulla settantina, la pelle scura in netto contrasto con il candore della barba e dei capelli che gli ornavano solo la nuca e i lati del capo. Indossava un completo viola e parlava con una voce baritonale che infondeva tranquillità.
-– Buonasera a tutti, il mio nome è Amos Lawal. Sono il responsabile della gestione degli Eventi Altamente Improbabili. Il motivo per cui siamo convocati è che si è verificato un omicidio e colui che si è autodenunciato quale colpevole risulta essere un cittadino del Satellite. Naturalmente sappiamo tutti che, da quando l’upgrade cerebrale è stato universalmente adottato sul Satellite, la criminalità si è rapidamente azzerata. Nessun dato relativo alle condizioni immediatamente precedenti l’evento lasciava presagire un’inversione di tendenza: i nostri modelli, nelle previsioni calcolate pochi minuti prima dell’incidente, assegnavano una probabilità trascurabile all’accadimento di un evento del genere. Siamo pertanto qui. Conrad Isokainen, in veste di capo dei Servizi d’Ordine e Sicurezza, manterrà la responsabilità del caso fino ad eventuale nuova disposizione.
+– Buonasera a tutti, il mio nome è Amos Lawal. Sono il responsabile della gestione degli Eventi Altamente Improbabili. Il motivo per cui siamo convocati è che si è verificato un omicidio e colui che si è autodenunciato quale colpevole risulta essere un cittadino del Satellite. Naturalmente sappiamo tutti che, da quando l’upgrade cerebrale è stato universalmente adottato sul Satellite, la criminalità si è rapidamente azzerata. Nessun dato relativo alle condizioni immediatamente precedenti l’evento lasciava presagire un’inversione di tendenza: i nostri modelli, nelle previsioni calate pochi minuti prima dell’incidente, assegnavano una probabilità trascurabile all’accadimento di un evento del genere. Siamo pertanto qui. Conrad Isokainen, in veste di capo dei Servizi d’Ordine e Sicurezza, manterrà la responsabilità del caso fino ad eventuale nuova disposizione.
 Il secondo a presentarsi fu un uomo dal viso scarno, le cui rughe sembravano indicare una scarsa propensione al sorriso.
 – Karl Jankowski, – enunciò con voce piatta, – specialista in ambito psicologico-neuorologico. Ho già esaminato le scansioni cerebrali del soggetto, e non risulta alcunché di anomalo da segnalare, almeno ad una prima analisi. Sono in corso ulteriori approfondimenti da parte dei miei assistenti. Tengo a precisare che essi non sanno che stanno esaminando un caso reale: è stato detto loro che si tratta di una simulazione. Al termine di questo incontro effettuerò personalmente un colloquio con il soggetto e vi aggiornerò sulle mie valutazioni.
 Fu il turno dell’unica donna del gruppo, nonché l’unica persona al di sotto dei quarant’anni, una ragazza esile e pallida, dai corti capelli corvini: – Saya Kaneko, direttrice del Dipartimento di Modellistica. Come già detto da Lawal in apertura, siamo al cospetto di un evento non ritenuto probabile dai nostri modelli. Ricordo che le previsioni prodotte dal nostro dipartimento si sono rivelate estremamente precise nel corso dei due secoli di attività, e che acquisiscono sempre più accuratezza col passare del tempo e con l’influsso di nuovi dati. La Procedura per Eventi Altamente Improbabili è stata attivata, l’ultima volta, 47 anni orsono. Detto ciò, l’evento imprevisto è accaduto. In questo momento ho pertanto avviato le analisi per prevedere gli effetti di vari possibili azioni che saranno intraprese in risposta a quanto accaduto.
@@ -607,15 +619,15 @@ Ovviamente non lo disse.
                 })
                 .join('');
 
-if (styleType === 'mono') {
-    container.className = "space-y-4 text-slate-300 text-base sm:text-lg leading-relaxed font-sans max-w-3xl mx-auto";
-    container.innerHTML = `
-        <h3 class="font-display font-bold text-xl sm:text-2xl text-white mb-4">${chap.title}</h3>
-        <div class="bg-night/60 border border-white/10 rounded-xl p-6 sm:p-8 font-mono text-slate-200 text-sm sm:text-base leading-relaxed space-y-4">
-            ${paragraphsHtml}
-        </div>
-    `;
-} else if (styleType === 'newspaper') {
+            if (styleType === 'mono') {
+                container.className = "space-y-4 text-slate-300 text-base sm:text-lg leading-relaxed font-sans max-w-3xl mx-auto";
+                container.innerHTML = `
+                    <h3 class="font-display font-bold text-xl sm:text-2xl text-white mb-4">${chap.title}</h3>
+                    <div class="bg-night/60 border border-white/10 rounded-xl p-6 sm:p-8 font-mono text-slate-200 text-sm sm:text-base leading-relaxed space-y-4">
+                        ${paragraphsHtml}
+                    </div>
+                `;
+            } else if (styleType === 'newspaper') {
                 container.className = "space-y-4 text-slate-300 text-base sm:text-lg leading-relaxed font-sans max-w-3xl mx-auto";
                 const headlineHtml = chap.headline 
                     ? `<h4 class="font-serifNews font-bold text-2xl sm:text-3xl text-white tracking-tight mt-1">${chap.headline}</h4>` 
@@ -679,7 +691,7 @@ if (styleType === 'mono') {
                 btn.innerHTML = '<span>Nascondi Metadati</span>';
             } else {
                 box.classList.add('hidden');
-                btn.innerHTML = '<span>Ispeziona Metadati del Manoscritto</span>';
+                btn.innerHTML = '<span>Ispeziona Metadati</span>';
             }
         }
 
