@@ -6,10 +6,10 @@
     <title>CLOVERBALL — Il Romanzo di Fantascienza</title>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Inter, JetBrains Mono & Space Grotesk -->
+    <!-- Google Fonts: Inter, JetBrains Mono, Space Grotesk & Merriweather (Newspaper) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
     
     <script>
         tailwind.config = {
@@ -20,6 +20,7 @@
                         sans: ['Inter', 'sans-serif'],
                         display: ['Space Grotesk', 'sans-serif'],
                         mono: ['JetBrains Mono', 'monospace'],
+                        serifNews: ['Merriweather', 'Georgia', 'serif'],
                     },
                     colors: {
                         night: '#060913',
@@ -155,7 +156,7 @@
                         <!-- Kindle Unlimited Badge -->
                         <div class="mt-6 inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sky-500/10 border border-sky-400/30 font-mono text-xs text-sky-300">
                             <span class="w-2 h-2 rounded-full bg-sky-400"></span>
-                            <span>Incluso in <strong>Kindle Unlimited</strong></span>
+                            <span>Incluso in <strong>Kindle+</strong></span>
                         </div>
                     </div>
 
@@ -163,7 +164,7 @@
                     <div class="lg:col-span-7 space-y-6">
                         <!-- Strillo / Fascetta -->
                         <div class="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-lg bg-amberCore/15 border border-amberCore/35 text-amberGlow font-mono text-xs sm:text-sm font-medium">
-                            <span>«Un universo diviso tra chi sa e chi obbedisce.»</span>
+                            <span>«Forse l’upgrade genera un cervello potenziato ma preconfezionato?»</span>
                         </div>
 
                         <div>
@@ -171,20 +172,20 @@
                                 CLOVERBALL
                             </h1>
                             <p class="font-mono text-xs sm:text-sm text-slate-400 uppercase tracking-widest mt-2">
-                                Fantascienza Speculativa &amp; Mistero // Edizione Indipendente
+                                Fantascienza Speculativa &amp; Sport // Edizione Indipendente
                             </p>
                         </div>
 
                         <!-- Sinossi Breve (Quarta di Copertina) -->
                         <div class="bg-anthracite/85 border-l-4 border-amberCore rounded-r-xl p-6 shadow-xl space-y-3.5 text-slate-200 leading-relaxed text-base">
                             <p>
-                                Luka Bratovic è a bordo del Convoglio che fa la spola tra Pianeta e Satellite. Ma dei pendolari che solitamente lo gremiscono non c'è l'ombra: sono tutti davanti ai teleschermi a seguire le finali del <strong class="text-white">CloverBall</strong>.
+                                Luka Bratovic è a bordo del Convoglio che fa la spola tra Pianeta e Satellite, ma dei pendolari che solitamente lo gremiscono non c'è nemmeno l'ombra: sono tutti davanti ai teleschermi a seguire le finali di <strong class="text-white">CloverBall</strong>.
                             </p>
                             <p class="text-slate-300">
-                                Luka è solo con un turbine di pensieri, scatenato da una chiamata ricevuta poco prima: suo fratello <strong class="text-white">Davor</strong> ha ucciso una persona. Non solo: ha scoperto che, segretamente, era diventato un cittadino satellitare.
+                                Luka è solo con un turbine di pensieri, scatenato da una chiamata ricevuta poco prima: suo fratello Davor ha ucciso una persona; inoltre ha appena scoperto che da qualche tempo era diventato cittadino satellitare.
                             </p>
                             <p class="text-amberGlow font-medium italic">
-                                Perché commettere un crimine in un luogo in cui la criminalità è estinta? E, soprattutto, come ha fatto a ottenere l'accesso a un upgrade cerebrale?
+                                Perché ha commesso un omicidio, per di più in un luogo in cui la criminalità era da tempo estinta? E come ha fatto a ottenere l'installazione di un upgrade cerebrale per diventare un Satellitare?
                             </p>
                         </div>
 
@@ -194,17 +195,17 @@
                             
                             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
                                 <!-- Button 1: eBook / Kindle Unlimited -->
-                                <a href="https://www.amazon.it" target="_blank" rel="noopener noreferrer" onclick="showToast('Apertura scheda Amazon Kindle / Unlimited...')"
+                                <a href="https://www.amazon.it/dp/B0HQ1DFDSX" target="_blank" rel="noopener noreferrer" onclick="showToast('Apertura scheda Amazon Kindle / Unlimited...')"
                                    class="flex flex-col justify-center bg-amberCore hover:bg-amberGlow text-white p-4 rounded-xl shadow-lg shadow-amberCore/25 transition transform hover:-translate-y-0.5">
                                     <div class="flex items-center justify-between font-bold text-base">
-                                        <span>Edizione eBook • € 2,99</span>
+                                        <span>eBook • € 2,99 (o gratis*)</span>
                                         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
                                     </div>
-                                    <span class="font-mono text-[11px] text-orange-100 mt-1">Gratis con Kindle Unlimited o acquisto digitale</span>
+                                    <span class="font-mono text-[11px] text-orange-100 mt-1">* Gratis con Kindle+</span>
                                 </a>
 
                                 <!-- Button 2: Cartaceo -->
-                                <a href="https://www.amazon.it" target="_blank" rel="noopener noreferrer" onclick="showToast('Apertura scheda Amazon Cartaceo...')"
+                                <a href="https://www.amazon.it/dp/B0HQ3HMBXK" target="_blank" rel="noopener noreferrer" onclick="showToast('Apertura scheda Amazon Cartaceo...')"
                                    class="flex flex-col justify-center bg-surface hover:bg-slate-800 text-white border border-white/15 hover:border-amberCore/50 p-4 rounded-xl transition transform hover:-translate-y-0.5">
                                     <div class="flex items-center justify-between font-bold text-base">
                                         <span>Edizione Cartacea • € 9,99</span>
@@ -292,7 +293,7 @@
                 <div class="bg-surface/80 border border-white/15 rounded-2xl p-6 sm:p-10 relative overflow-hidden">
                     <!-- Subtle Classified Stamp -->
                     <div class="flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-4 mb-6 font-mono text-xs">
-                        <span class="text-amberGlow font-bold tracking-wider">FASCICOLO AUTORE // IDENTITÀ NON DIVULGATA</span>
+                        <span class="text-amberGlow font-bold tracking-wider">FASCICOLO AUTORE</span>
                         <span class="px-2.5 py-1 rounded bg-white/5 text-slate-400 border border-white/10">STATO: [ANONYMOUS_UPLOAD]</span>
                     </div>
 
@@ -301,10 +302,7 @@
                             Chi ha scritto <em>CloverBall</em>?
                         </h3>
                         <p>
-                            Proprio come l'enigmatico inventore dell'<strong>Upgrade Cerebrale</strong> al centro del romanzo — che scelse di lasciare la propria opera nel mondo senza firmarla, celando la verità tra le pagine di un anonimo volume dalla copertina arancione — anche l'autore di questo libro ha scelto per il momento di restare dietro le quinte.
-                        </p>
-                        <p class="text-slate-400 italic">
-                            «La porta d'ingresso è impossibile da scardinare; ma se trovi la chiave ed entri, nessuno ti fa domande.»
+                            Come per l'enigmatico inventore dell'<strong>Upgrade Cerebrale</strong> del romanzo, l'identità dellautore di questo libro è al momento ignota. Tuttavia alcuni indizi possono aiutarci a svelarla.
                         </p>
                     </div>
 
@@ -320,8 +318,9 @@
                     <div id="author-clue-box" class="hidden mt-4 p-4 rounded-xl bg-night/90 border border-amberCore/30 font-mono text-xs text-slate-300 space-y-1.5">
                         <p class="text-amberGlow">// FRAMMENTO RECUPERATO DAL FILE SORGENTE:</p>
                         <p>• Periodo di elaborazione: 2023 – 2026 (su supporto a inchiostro elettronico).</p>
-                        <p>• Traccia sonora rilevata nelle revisioni: riferimenti criptati alla discografia dei Beatles.</p>
-                        <p>• Messaggio per il lettore: <em>"Non serve conoscere il nome dell'architetto per esplorare l'arena."</em></p>
+                        <p>• Originariamente scritto su supporto a inchiostro elettronico.</p>
+                        <p>• Nomi assegnati alle versioni del romanzo prima della pubblicazione: titoli di canzoni dei Beatles</p>
+                        <p>• <em>Nessuno strumento di Intelligenza Artificiale ha scritto alcuna parte del testo.</em></p>
                     </div>
                 </div>
             </div>
@@ -345,10 +344,13 @@
     </div>
 
     <script>
-        // --- 1. CHAPTER READER CONTENT (USA I BACKTICK `...` PER INCOLLARE IL TESTO SU PIÙ RIGHE!) ---
+        // --- 1. CHAPTER READER CONTENT ---
+        // Puoi usare *testo tra asterischi* per ottenere il corsivo in qualsiasi capitolo!
+        // Opzioni "style": 'standard' (normale), 'mono' (terminale/monospace), 'newspaper' (articolo di giornale)
         const chapters = {
             1: {
                 title: "Capitolo 1",
+                style: "standard",
                 text: `Il Professore stava tenendo la lezione di storia davanti a una quarantina di studenti. L’aula ne poteva ospitare oltre duecento, pertanto appariva semideserta; a sua memoria era sempre stato così da quando aveva iniziato a insegnare parecchi decenni prima.
 Era seduto alla cattedra, la schiena ricurva e il mento appoggiato sul dorso delle mani ossute; parlava lentamente: – Nel primo modulo, lo scorso anno, ci siamo occupati dell’era pre-galattica, nella quale l’umanità era concentrata su un unico pianeta, quello in cui la specie ha avuto origine. Nel secondo modulo, sempre l’anno passato, abbiamo approfondito l’era della colonizzazione intergalattica, in cui, grazie a una serie di avanzamenti tecnologici, l’umanità ha dato vita a un’enorme espansione verso innumerevoli pianeti della galassia, fino ai suoi angoli più remoti. In questo semestre ci focalizzeremo sulla storia del sistema Pianeta-Satellite su cui abitiamo.
 Si alzò lentamente in piedi e proseguì: – Conoscete i miei corsi ormai: nelle prime lezioni ci concentreremo sugli eventi chiave, come la perdita di contatti dal resto della galassia e l’invenzione che ha influenzato il tessuto economico e sociale dei nostri due mondi, e successivamente ripercorreremo cronologicamente i tre secoli della nostra storia, andando a soffermarci sugli accadimenti relativamente meno importanti. In qualsiasi momento del semestre siete invitati a portare il vostro contributo alle lezioni, approfondendo argomenti che maggiormente vi interessano, e presentando alla classe i risultati delle vostre ricerche. Naturalmente fatemi sapere con qualche giorno d’anticipo quando intendete sostituirmi alla cattedra, e lasciate libero un posto in prima fila, che sono troppo vecchio per andare a sedermi dietro.
@@ -358,7 +360,7 @@ A quell’ora (il Professore teneva sempre le sue lezioni all’inizio della ser
 Passavano un tempo variabile tra una mezz'ora e due-tre ore, chiacchierando amabilmente di libri e cultura, e commentando i fatti del giorno.
 – Non ci saranno fatti del giorno per le prossime due settimane, – affermò il Professore dopo aver sorseggiato un po’ del suo tè, – solo CloverBall, finché le Grandi Finali non saranno concluse.
 Aveva pronunciato le sue parole senza alcun astio, e le immagini proiettate sulla parete le confermavano: a metà notiziario il susseguirsi di sequenze di atleti e sostenitori appassionati non accennava a esaurirsi.
-Everland aveva battuto, il giorno prima, Wonder City in gara-1 delle finali satellitari; quella sera, di lì a poco, sarebbe toccato alle squadre di Cranberry Fields e Stahlburg inaugurare la serie che avrebbe assegnato il titolo di campione planetario. Nel giro di poco meno di una settimana, le squadre vincitrici nei rispettivi mondi si sarebbero sfidate nelle Grandi Finali. Poi, una volta dissipatosi il clamore, il mondo del CloverBall sarebbe andato in letargo per qualche mese, e le vite sul Pianeta e sul Satellite sareb-bero tornate alla normalità.
+Everland aveva battuto, il giorno prima, Wonder City in gara-1 delle finali satellitari; quella sera, di lì a poco, sarebbe toccato alle squadre di Cranberry Fields e Stahlburg inaugurare la serie che avrebbe assegnato il titolo di campione planetario. Nel giro di poco meno di una settimana, le squadre vincitrici nei rispettivi mondi si sarebbero sfidate nelle Grandi Finali. Poi, una volta dissipatosi il clamore, il mondo del CloverBall sarebbe andato in letargo per qualche mese, e le vite sul Pianeta e sul Satellite sarebbero tornate alla normalità.
 – Penso che mi avvierò verso casa a metà del secondo quarto, – comunicò Luka, più a se stesso che ai suoi compagni di tè; – non ci sarà nessuno in giro durante la partita, e senza traffico sarò sul divano per l’inizio del terzo quarto.
 Il suo dispositivo personale, che teneva all’avambraccio, si illuminò, indicando una chiamata audio in arrivo.
 – Uffici Centrali del Satellite… – lesse ad alta voce. – E che vorranno da un umile planetario come me quegli uomini tanto importanti lassù? Professore, Miss Rodrigues, vogliate scusarmi.
@@ -384,6 +386,7 @@ Da quanto tempo lo era? E, soprattutto, come aveva fatto a diventarlo?`
             },
             2: {
                 title: "Capitolo 2",
+                style: "mono", // Font monospace stile terminale / registro digitale
                 text: `Dipartimento per l’Indirizzo del Progresso
 Federazione Intergalattica
 
@@ -391,48 +394,163 @@ Protocollo BU001 - Livello di riservatezza: 5/5
 
 Oggetto: Valutazione iniziale e parere di orientamento per l’innovazione in fase di sviluppo nr 26643320
 
-Descrizione sintetica: L’innovazione consentirà di incre-mentare istantaneamente la conoscenza individuale trami-te upload di informazioni al cervello.
+Descrizione sintetica: L’innovazione consentirà di incrementare istantaneamente la conoscenza individuale tramite upload di informazioni al cervello.
 
-Stato di avanzamento attuale: l’idea di fondo è stata for-malmente progettata dagli ideatori [CENSURATO] (sviluppa-tore tecnico) e [CENSURATO] (neurobiologo). Attualmente in fase di studio e sperimentazione la tecnica per la trasfor-mazione delle informazioni in impulsi caricabili sul cervello umano.
+Stato di avanzamento attuale: l’idea di fondo è stata formalmente progettata dagli ideatori [CENSURATO] (sviluppatore tecnico) e [CENSURATO] (neurobiologo). Attualmente in fase di studio e sperimentazione la tecnica per la trasformazione delle informazioni in impulsi caricabili sul cervello umano.
 
-Stime su possibilità e tempi di realizzazione: realizzazione altamente probabile (85%) nell’arco di 7-8 anni con gli strumenti e i fondi attualmente a disposizione degli ideato-ri.
+Stime su possibilità e tempi di realizzazione: realizzazione altamente probabile (85%) nell’arco di 7-8 anni con gli strumenti e i fondi attualmente a disposizione degli ideatori.
 Con incremento aggressivo di finanziamenti e personale tecnico di supporto, si stima una riduzione a 2-3 anni per il completamento.
 
-Rischi per la salute: Livello Medio. Si renderà necessaria una fase di sperimentazione su animali e, successivamente, su umani. Ideatori molto prudenti, specialmente il neurobiolo-go, spesso alle prese con crisi di coscienza.
+Rischi per la salute: Livello Medio. Si renderà necessaria una fase di sperimentazione su animali e, successivamente, su umani. Ideatori molto prudenti, specialmente il neurobiologo, spesso alle prese con crisi di coscienza.
 
-Potenziale impatto: Molto Elevato. Si verrebbe di fatto a creare una versione intellettualmente superiore della spe-cie umana.
+Potenziale impatto: Molto Elevato. Si verrebbe di fatto a creare una versione intellettualmente superiore della specie umana.
 
 Possibili effetti indesiderati: [CENSURATO]
 
 Raccomandazioni di Indirizzo:
 Stanziamento di fondi per le soluzioni emergenti prioritarie (Classe A-star);
 Inserimento del progetto nell’ambito del Protocollo AB001;
-[CENSURATO].
-`
+[CENSURATO].`
             },
             3: {
                 title: "Capitolo 3",
-                text: `Incolla qui il testo del Capitolo 3 tra i due simboli backtick.`
+                style: "standard",
+                text: `La sveglia di Angela Kreuzmann aveva suonato per un po’.
+Era partita con una melodia vellutata che non aveva ottenuto alcuna reazione da parte di lei. I pezzi successivi erano stati un crescendo sia di ritmo sia di volume, fino a quando Angela aveva aperto gli occhi e, qualche secondo dopo, ordinato: – Basta Chiron!
+– Non finché non ti vedo in piedi, – aveva ribattuto la voce del suo dispositivo personale.
+Angela si era alzata e, stiracchiandosi, aveva chiesto: – Cosa bolle in pentola?
+– Stasera sei di servizio alla partita di CloverBall, gara-1 tra Everland e Wonder City. Le autorizzazioni per i tuoi spostamenti sono aggiornate.
+– Bene. Altro?
+– C’è un messaggio di tua madre.
+– La preghiera del giorno.
+– Esatto. Te la leggo?
+– Controlla che non ci sia altro nel messaggio e poi rispondi che le voglio bene.
+– Non c’è altro. In base agli alimenti presenti nel frigorifero e nella dispensa, all’attività fisica che hai fatto in questi giorni, e alla giornata che ti attende, consiglio una colazione con frullato di mele e kiwi, e uno yogurt.
+– Grazie Chiron, per il momento non ho più bisogno. Proietta le notizie.
+Angela aveva poi mangiato le sue uova strapazzate con bacon, mentre scorrevano le immagini che ripercorrevano il cammino delle squadre di Everland e Wonder City verso la finale.
+La casa di Angela si trovava nei pressi dell’astrostazione satellitare, all’interno del quartiere dedicato agli alloggi dei Planetari che, come lei, prestavano servizio sul Satellite. Si trattava di abitazioni confortevoli che l’amministrazione forniva a titolo gratuito ai lavoratori planetari che preferivano non rientrare su Enea con il Convoglio a fine turno. 
+All’interno del quartiere, denominato Borgo Ascanio, i Planetari avevano piena libertà di movimento. Quando però Angela, nel pomeriggio, si era apprestata a raggiungere il luogo in cui avrebbe prestato servizio, con un gesto automatico aveva passato il proprio dispositivo personale accanto allo scanner installato all’uscita di Borgo Ascanio, attivando così la propria geolocalizzazione: se i suoi spostamenti sul Satellite si fossero significativamente discostati da quelli autorizzati, si sarebbe attivata una procedura di controllo. 
+La densità abitativa di Anchise era estremamente bassa. Il Satellite era strutturato in aree tematiche: gli impianti sportivi si trovavano tutti a SportsWorld, una vasta area all’interno dell’Entertainment District, il subcontinente in cui erano concentrate tutte le forme di svago. Le squadre finaliste rappresentavano le aree residenziali di Everland e Wonder City, ma entrambe avevano disputato tutti i loro incontri nelle arene di SportsWorld.
+Quella sera Angela aveva raggiunto la CloverBall Arena numero 1 di SportsWorld quattro ore prima dell’inizio della partita per prestare servizio nella sfera sud. Come sempre, non c’era stato alcun disordine, così aveva potuto seguire l’andamento dell'incontro. 
+Le fasi decisive del match si erano svolte per lo più nelle sfere nord e ovest, ma un momento chiave aveva infiammato gli spalti della sfera sud nel terzo periodo. Isabelle O’Connor, apparentemente in posizione non minacciosa, aveva calciato la palla arancione contro la parete della sfera, con un effetto perfettamente calibrato: il risultato era stato un passaggio di sponda perfetto per Markus Jansen che, calandosi dall’alto, si era limitato ad appoggiare di piatto la palla nell’anello. Il punto aveva ridato qualche speranza ai Silver Rockets di Wonder City, che però non avevano completato la rimonta.
+Per rilassarsi un po’ al termine di quella giornata, Angela aveva deciso di scendere alla fermata prima di Borgo Ascanio e di farsi una passeggiata di un paio di chilometri nella piacevole brezza serale. Fu mentre attraversava il ponte sul fiume Torus che si era sentita chiamare da un lamento disperato.
+– Agente, agente! Da questa parte per favore.
+Si era avvicinata a chi sembrava bisognoso di aiuto e aveva trovato Davor Bratovic, in evidente stato confusionale, che le aveva confessato di aver procurato la morte di una persona.
+Angela, per poco non era entrata a sua volta in stato confusionale quando, scansionando il dispositivo personale di Davor, aveva scoperto che il reo confesso era un cittadino del Satellite.
+Inserita la segnalazione nel proprio dispositivo, qualche istante dopo si era trovata a parlare con Conrad Isokainen, il capo dei Servizi d’Ordine e Sicurezza del Satellite.
+– Agente Kreuzmann, – le aveva ordinato dopo aver esaminato le informazioni, con la voce di chi, fino a poco prima, stava dormendo, – si rechi immediatamente con il presunto assassino presso gli Uffici Centrali. Sto già provvedendo a impostare tutte le autorizzazioni di cui avrà bisogno. Ci vediamo nel mio ufficio. Non informi nessuno dell’accaduto e, se non si rivela necessario, eviti di limitare la libertà di movimento della persona sotto la sua custodia. L’ideale sarebbe che chi vi vedesse non avesse l’impressione di assistere ad un arresto.`
             },
             4: {
                 title: "Capitolo 4",
-                text: `Incolla qui il testo del Capitolo 4 tra i due simboli backtick.`
+                style: "standard",
+                text: `Il Convoglio era il mezzo di trasporto pubblico che collegava Pianeta e Satellite: si trattava di una lunga fila di capsule, che in un’ora e mezza copriva la distanza tra i due corpi celesti. Ogni giorno effettuava quattro corse in ciascuna direzione; solo i Planetari se ne servivano, i Satellitari raggiungevano il Pianeta con mezzi privati, nelle rare occasioni in cui dovevano compiere il viaggio.
+A pochi minuti dall’inizio di gara-1 tra Cranberry Fields e Stahlburg, il Convoglio era praticamente vuoto; Luka si accomodò in una capsula, che poteva contenere fino a venti passeggeri, solo con i propri pensieri.
+<i>Davor era un cittadino satellitare e lui non ne sapeva nulla. Quando era successo? E, soprattutto, come?...
+Per diventarlo occorreva sottoporsi a un upgrade cerebrale maggiore, che richiedeva una disponibilità economica fuori della portata di qualunque planetario…
+Aveva commesso un omicidio, quindi non era da escludersi un precedente atto illegale per ottenere l’upgrade…
+Impossibile…
+Non era mai successo…
+Possibile che suo fratello fosse riuscito per primo ad eludere i sistemi che tanto gelosamente custodivano i dettagli del sistema dell’upgrade cerebrale? Poi reato chiama reato, forse la vittima era qualcuno che sapeva e avrebbe potuto parlare. E alla fine, troppo tardi, Davor si era accorto di aver superato la linea di non ritorno, la coscienza si era affacciata, e l’aveva spinto a confessare…
+Oppure aveva contratto un debito enorme per accedere all’upgrade e, non potendo pagare, aveva deciso di eliminare il creditore. O forse era stato finanziato da una persona senza scrupoli che, in cambio del denaro, gli aveva chiesto di far fuori qualcuno per suo conto…</i>
+Luka si rese conto che, se avesse continuato a seguire quel vortice di ipotesi basate su nessuna informazione concreta, avrebbe perso la lucidità prima di arrivare agli Uffici Centrali. Forse il CloverBall avrebbe potuto tenergli la mente occupata per il resto del viaggio; così chiese al proprio dispositivo di proiettare la partita sul vetro della capsula.
+Le prime immagini che apparvero mostrarono la classica veduta aerea che caratterizzava le arene di CloverBall: quattro sfere trasparenti, disposte a formare una sorta di quadrifoglio, con le tribune a cingerne le pareti esterne. All’interno, i giocatori, cinque per squadra in ogni sfera, stavano ultimando il riscaldamento.
+Cominciarono quindi le carrellate sui protagonisti più attesi.
+Ingrid van Beek, per gli Stahlburg Sparks, e Marco Diamanti, per i Lampoons di Cranberry Fields, cominciavano nella sfera sud, in cui si trovava la palla arancio, quella che poteva essere giocata con tutto il corpo eccetto le braccia: il loro indiscusso talento nel calciare li rendeva particolarmente efficaci.
+A est si trovava la palla rossa, che poteva essere toccata con qualsiasi parte del corpo, ma giocata esclusivamente di prima intenzione e senza servirsi delle pareti della sfera quali sponde. I giocatori di spicco, in questo caso, erano Song Liu per i Lampoons e Pedro Suarez per gli Sparks.
+La palla gialla si trovava nel campo settentrionale. I giocatori dovevano servirsi di attrezzi per spostarla, quali racchette, mazze e bastoni. Le tipologie di attrezzi consentite erano pressoché illimitate e ciascun atleta ne aveva a disposizione tre: non era infrequente vedere, nel pieno di un’azione, un giocatore infilare rapidamente la racchetta nello zaino ed estrarre un bastone con la spatola ricurva per colpire la palla e indirizzarla verso l’anello. Irina Kravchenko e Martha Barbosa erano inquadrate, in quanto ritenute le migliori con la palla gialla.
+Infine, a ovest, iniziavano i giocatori polivalenti, così denominati in quanto le regole per la palla bianca cambiavano continuamente durante l’incontro: per la regia, i nomi da tenere d’occhio erano Kebede Meseret e Yosef Dahan.
+Anche i fratelli Bratovic erano stati dei polivalenti. 
+Come tutti i bambini avevano praticato il CloverBall: Luka non emergeva in nessuna delle tecniche, ma se la cavava in tutte, in parte grazie alla capacità di essere sempre al posto giusto nel momento giusto; Davor, al contrario, dominava qualsiasi fosse il colore della palla e, quando si trovava ad affrontare i non specialisti schierati per la palla bianca, era inarrestabile. In più c’era l’intesa tra i due fratelli, che rendeva il loro gioco insieme migliore della somma delle rispettive individualità.
+Crescendo, per Luka era diventato sempre più difficile trovare posto nelle squadre via via più competitive, così aveva lasciato intorno ai sedici anni. Davor, invece, aveva continuato a fare il bello e il cattivo tempo, qualsiasi fosse il livello dei suoi compagni e dei suoi avversari. Sembrava destinato a una carriera da cloverballer ma, quando il loro padre morì in un incidente sul lavoro durante la costruzione di un’arena sul Satellite, decise che non avrebbe più praticato lo sport che in qualche modo aveva portato via il suo vecchio.
+<i>Forse Davor aveva scoperto che non era stato un incidente e, dopo tanti anni, aveva trovato il colpevole della morte del loro genitore e si era vendicato!...</i>
+Il viaggio di Luka continuò alternando momenti in cui la partita sgombrava la sua mente ad altri in cui si ostinava a cercare il bandolo dell’intricata matassa.
+Quando arrivò all’astrostazione del Satellite, l’incontro non era ancora terminato, ma Stahlburg era in pieno controllo: fin dall’inizio gli Sparks erano parsi più forti e, soprattutto, più lucidi sul piano tattico.`
             },
             5: {
                 title: "Capitolo 5",
-                text: `Incolla qui il testo del Capitolo 5 tra i due simboli backtick.`
+                style: "standard",
+                text: `Conrad Isokainen percorreva avanti e indietro a lunghe falcate il proprio ufficio, nell’attesa che, da un momento all’altro, i monitor alle pareti si attivassero. Teneva le mani conficcate nelle tasche, e di tanto in tanto estraeva la sinistra per lisciarsi i folti baffi.
+Quando erano arrivati l’agente Angela Kreuzmann e il reo confesso Davor Bratovic, aveva inserito nel computer tutte le informazioni relative all’incidente; si era così definitivamente innescata la Procedura per Eventi Altamente Improbabili, ed era stata automaticamente indetta una riunione d’emergenza nel giro di un’ora. Nell’attesa aveva interrogato Bratovic, poi si era confrontato con l’agente Kreuzmann; infine li aveva congedati e si era scaldato un tramezzino.
+I monitor iniziarono ad accendersi e, uno alla volta, apparvero i volti di cinque persone a Conrad sconosciute.
+Il più anziano del gruppo prese la parola. Il mezzo busto che appariva sullo schermo era quello di un uomo sulla settantina, la pelle scura in netto contrasto con il candore della barba e dei capelli che gli ornavano solo la nuca e i lati del capo. Indossava un completo viola e parlava con una voce baritonale che infondeva tranquillità.
+– Buonasera a tutti, il mio nome è Amos Lawal. Sono il responsabile della gestione degli Eventi Altamente Improbabili. Il motivo per cui siamo convocati è che si è verificato un omicidio e colui che si è autodenunciato quale colpevole risulta essere un cittadino del Satellite. Naturalmente sappiamo tutti che, da quando l’upgrade cerebrale è stato universalmente adottato sul Satellite, la criminalità si è rapidamente azzerata. Nessun dato relativo alle condizioni immediatamente precedenti l’evento lasciava presagire un’inversione di tendenza: i nostri modelli, nelle previsioni calcolate pochi minuti prima dell’incidente, assegnavano una probabilità trascurabile all’accadimento di un evento del genere. Siamo pertanto qui. Conrad Isokainen, in veste di capo dei Servizi d’Ordine e Sicurezza, manterrà la responsabilità del caso fino ad eventuale nuova disposizione.
+Il secondo a presentarsi fu un uomo dal viso scarno, le cui rughe sembravano indicare una scarsa propensione al sorriso.
+– Karl Jankowski, – enunciò con voce piatta, – specialista in ambito psicologico-neuorologico. Ho già esaminato le scansioni cerebrali del soggetto, e non risulta alcunché di anomalo da segnalare, almeno ad una prima analisi. Sono in corso ulteriori approfondimenti da parte dei miei assistenti. Tengo a precisare che essi non sanno che stanno esaminando un caso reale: è stato detto loro che si tratta di una simulazione. Al termine di questo incontro effettuerò personalmente un colloquio con il soggetto e vi aggiornerò sulle mie valutazioni.
+Fu il turno dell’unica donna del gruppo, nonché l’unica persona al di sotto dei quarant’anni, una ragazza esile e pallida, dai corti capelli corvini: – Saya Kaneko, direttrice del Dipartimento di Modellistica. Come già detto da Lawal in apertura, siamo al cospetto di un evento non ritenuto probabile dai nostri modelli. Ricordo che le previsioni prodotte dal nostro dipartimento si sono rivelate estremamente precise nel corso dei due secoli di attività, e che acquisiscono sempre più accuratezza col passare del tempo e con l’influsso di nuovi dati. La Procedura per Eventi Altamente Improbabili è stata attivata, l’ultima volta, 47 anni orsono. Detto ciò, l’evento imprevisto è accaduto. In questo momento ho pertanto avviato le analisi per prevedere gli effetti di vari possibili azioni che saranno intraprese in risposta a quanto accaduto.
+– Arlo Baat, sociologo, – farfugliò un uomo corpulento, con una lunga barba e capelli spettinati, che indossava un maglione scolorito e liso. – Naturalmente le analisi del team di Kaneko ci forniranno gli scenari, con relative probabilità di avveramento, risultanti dalle nostre decisioni e azioni. Dal mio canto, tengo a evidenziare come scelte di un certo peso possano influenzare i sentimenti della popolazione. Ad esempio, sul Satellite non esistono carceri, dato che la criminalità (almeno fino a qualche ora fa) era estinta. Se scegliamo di attivarne uno in risposta all’evento di fronte al quale ora ci troviamo, come reagiranno i nostri concittadini? Saranno rassicurati, o al contrario spaventati da qualcosa che non ha mai fatto parte delle loro vite? Analogamente, possiamo pensare di attivare forme di controllo simili a quelle a cui sottoponiamo i lavoratori provenienti dal Pianeta. Tuttavia, mentre noi magari pensiamo di aumentare il loro senso di sicurezza, potremmo in realtà ottenere l’effetto opposto e rendere la popolazione paranoica nei confronti di un sistema che ne limiti la libertà.
+– Da non trascurare, inoltre, la modalità di diffusione della notizia, inclusa l’eventualità di non diffonderla affatto. 
+L’intervento giungeva da una persona che indossava una sgargiante camicia floreale e un paio di occhiali non meno vistosi. Proseguì: – Chiedo scusa, non mi sono presentato: Huber Manner, Dipartimento Comunicazione. Non mi stupirebbe che i modelli di Kaneko indicassero la secretazione dell’evento tra le opzioni più percorribili. In fondo, la diffusione della notizia avrebbe ripercussioni significative sulle relazioni Satellite-Pianeta.
+– Il collega Manner ci ha visto giusto, – confermò immediatamente Kaneko. – Ho qui i risultati, appena sfornati, delle analisi statistiche: la secretazione della notizia è indicata, al momento, come la scelta con minore impatto negativo. Come potete vedere dalle tabelle, l’inasprimento dei controlli sui cittadini è accompagnato da un’elevata probabilità di crisi economica e da una maggiore prevalenza di fenomeni depressivi nella popolazione. Analogamente, l’istituzione di un carcere sembra destinata a ottenere l’effetto opposto di quello desiderato, con previsioni di un aumento del tasso di criminalità. Entrambe le opzioni, così come gran parte delle altre che potrete esaminare nelle tabelle che ho condiviso, presentano inoltre un rischio elevato di compromissione dei rapporti Satellite-Pianeta, con effetti che spaziano da manifestazioni e rinegoziazioni dei trattati, fino alla rivoluzione e alla guerra.
+– Non mi aspetterei che i Planetari continuassero ad accettare i controlli capillari sui loro spostamenti nel momento in cui apprendessero che anche noi siamo capaci di commettere gravi reati.
+Le parole erano uscite da un punto imprecisato nascosto tra la barba del sociologo Baat. Manner, che nel frattempo aveva spostato i grossi occhiali sopra il capo, gli fece eco: – Verrebbe a cadere la sorta di aura che consente al Satellite di mantenere un rapporto vantaggiosamente asimmetrico.
+– Un momento! – sbottò spazientito Isokainen, – state dicendo che la cosa migliore da fare sia fingere che nulla sia accaduto e comportarsi come se non si fosse appena verificato un omicidio?
+– Non è una soluzione definitiva, – rispose pacatamente Lawal, – ma al momento, le informazioni in nostro possesso ci suggeriscono di rimandare la diffusione della notizia.
+– C’è un morto, la famiglia vorrà sapere, chiederanno un esame delle videocamere di sorveglianza.
+– La legge ci consente di comunicare loro che, non essendoci alcun sospetto nei confronti di cittadini planetari, non è possibile mostrar loro le immagini di quanto accaduto. Non dimentichi quanto la privacy sia considerata importante dai nostri concittadini: non a caso i modelli non vedono di buon grado la soluzione di un aumento dei controlli. In alternativa possiamo riferire che il team di psicologi ritiene inopportuna la visione dell’evento da parte dei congiunti della vittima.
+– Questa situazione non mi piace per niente. E sia, per ora non divulghiamo la notizia. Dottor Jankowski, proceda immediatamente con il colloquio: cerchiamo di capire velocemente se il soggetto possa nuocere di nuovo. Nel frattempo cercherò di inventarmi qualcosa su come gestire la secretazione: questo Bratovic avrà qualcuno che lo aspetta a casa, mica possiamo farlo sparire e sperare che nessuno se ne accorga.
+– Non si preoccupi Isokainen. Anche se gli Eventi Altamente Improbabili capitano ogni mezzo secolo, abbiamo una certa dimestichezza nel gestire il flusso delle informazioni e nel tenere nascosto quello che non deve trapelare. Le comunicherò in privato i prossimi passi per la gestione di Bratovic.`
             },
             6: {
                 title: "Capitolo 6",
-                text: `Incolla qui il testo del Capitolo 6 tra i due simboli backtick.`
+                style: "newspaper", // Font serif editoriale impaginato come articolo di giornale
+                headline: "CloverBall: lo sport di tutti",
+                text: `<small>di Jayant Malik</small>
+Nel caso non ve ne foste accorti, sono iniziate le finali di CloverBall.
+Mentre si disputano le partite le strade sono deserte, nessuno risponde a una vostra chiamata. Anche i malintenzionati si prendono una pausa: i reati contro la proprietà e le persone sono al minimo durante gli incontri, nonostante la distrazione generale li favorirebbe.
+Vi siete mai chiesti perché il CloverBall ferma le nostre vite per un paio di settimane?
+Una miriade di sport sono nati (e molti di essi si sono estinti) dall’inizio della colonizzazione galattica. Solo il CloverBall, però, ha raggiunto - e poi ampiamente superato - la popolarità di cui godevano i protosport praticati sul pianeta in cui originò la nostra specie.
+Immaginatevi la scena: una squadra è in possesso dell’oggetto di gioco e tenta di farsi strada nel territorio avversario, cercando di raggiungere la meta. Niente di strano. Senonché, l’oggetto di gioco non è una palla, ma un teschio di cane. E i difensori sono dotati di catene, aste e spade, che non esitano a infliggere sui corpi degli avversari, causando infortuni gravi, quando non la morte.
+Oppure quest’altra: su una pista di acciaio sfrecciano pattinatori che si contendono una sfera, anch’essa di acciaio, e cercano di condurla nella porta avversaria. Ma non ci sono solo i pattinatori: dei motociclisti percorrono anche loro il tracciato, aiutando i compagni a prendere velocità, ma anche ostacolando gli avversari. Anche in questo caso la brutalità è all’ordine del giorno, e può portare, non di rado, al decesso di un giocatore.
+Qualcuno di voi starà già pensando: ecco, Malik si è montato la testa; ha avuto qualche riconoscimento per i suoi lavori di giornalista, e ora si cimenta in un romanzo distopico, approfittando delle finali di CloverBall per pubblicizzarlo.
+Niente di tutto questo. Le raccapriccianti discipline di cui sopra non sono distopia, bensì storia.
+Per motivi che forse i nostri sociologi potrebbero chiarire, gli sport che emersero durante le prime fasi della colonizzazione galattica condividevano un fondo di violenza: gli atleti erano più che altro guerrieri, disposti a mettere la propria vita sul piatto delle puntate. Il CloverBall ha finalmente interrotto questa tendenza, punendo ogni forma di contatto.
+È poi andato oltre.
+Le tute indossate dagli atleti rilevano la forza muscolare di ciascuno, attivando meccanismi di compensazione. L’eccellenza nella disciplina non è esclusivo appannaggio delle persone più prestanti, benché nessun cloverballer professionista si sognerebbe di trascurare una preparazione atletica che gli garantisca la necessaria resistenza.
+Questa democratizzazione fisica, insieme alla completa rimozione della componente violenta, ha significato un bacino di praticanti illimitato, che possono sfidarsi a dispetto delle differenze di prestanza di cui la natura li ha dotati; e, grazie all’intuizione dello staff tecnico di Green Lake ormai settant’anni orsono, la caduta della segregazione di genere: nel massimo campionato, il riconoscimento di miglior giocatore, negli ultimi vent’anni, è stato assegnato a una donna per tredici volte. E, cosa più importante, non è una notizia.
+Persino quando vi sedete sugli spalti, il CloverBall è capace di rimuovere le distinzioni. I quattro campi in cui la partita ha luogo sono sfere, all’interno delle quali, grazie alla gravità controllata, gli atleti fluttuano in ogni direzione. Le tribune, seguendo le curvature delle sfere, pongono tutti gli spettatori a ridosso dell’azione, eliminando (o quanto meno nascondendo per un paio d’ore) le disparità economiche che, in altri sport, mettono i più abbienti in prima fila, e gli altri lontano dal gioco. Grazie a ciò, in questi giorni in cui il CloverBall è in testa a ogni notiziario, l’impiegato ne parla con il proprio capo, entrambi consci che possono fruire dell’intrattenimento allo stesso modo; e ugualmente ne parlano l’operaio con l’uomo d’affari in attesa dell’arrivo della metro, e il netturbino con il sindaco della città di cui pulisce le strade.
+Il CloverBall ha conosciuto un successo senza eguali nella storia perché è davvero lo sport di tutto il popolo e, in questi giorni in cui raggiunge il suo culmine, la gente lo onora ignorando le chiamate e astenendosi da svaligiare gli appartamenti.
+Buone finali, ovunque vi troviate.`
             },
             7: {
                 title: "Capitolo 7",
-                text: `Incolla qui il testo del Capitolo 7 tra i due simboli backtick.`
+                style: "standard",
+                text: `– Angela! Che bella sorpresa! - esclamò Maria Kreuzmann aprendo la porta, – Benvenuta a casa!
+“Mamma, una casa ce l’ho, sul Satellite”, pensò Angela. Invece disse: – Sono contenta che il mio arrivo ti renda felice, tanto più che, se non hai nulla in contrario, mi fermerei un po’.
+– Come potrei avere qualcosa in contrario? – la rassicurò Maria facendola accomodare e mettendo l’acqua per il tè a scaldare.
+Era una donna minuta, con un’espressione austera, il colorito pallido e i capelli bianchi e corti. Il contrasto fisico con la figlia non poteva essere più marcato: Angela era alta, di corporatura robusta ma atletica, la carnagione olivastra e con lunghissimi capelli ricci; in più non lesinava di dispensare sorrisi radiosi.
+– Dimmi, come mai ti fermi un po’? Hai forse deciso di chiudere con questa storia di lavorare nel luogo dei peccatori?
+“Ecco che inizia la predica”.
+– No, mamma, soltanto mi hanno dato una vacanza premio e ho pensato di trascorrerla qui sul Pianeta.
+– Mi pare un’ottima idea. Magari stando un po’ di tempo tra la gente che si accontenta del cervello che Dio ha loro donato, ti verrà voglia di tornare ad essere una di noi.
+– Mamma, non sono una di loro, come dici tu. Lavoro sul Satellite, ma il mio cervello non ha ricevuto alcun upgrade.
+– Upgrade. Parli come loro. Come se si potesse migliorare il lavoro fatto da nostro Signore infilando qualche porcheria nella testa della gente.
+– Beh, c’è da dire che da quando i Satellitari hanno iniziato a farsi infilare le porcherie, hanno smesso di commettere reati.
+“Con una (molto recente) eccezione”, aggiunse, ma solo nei propri pensieri.
+– I disegni divini sono imperscrutabili. Come può realizzarsi la redenzione se lobotomizziamo la gente per renderla innocua? Ma smettiamola di battibeccare, figlia mia. Il Signore ci dà questa opportunità di stare un po’ insieme e non dobbiamo sprecarla.
+– Hai ragione mamma.
+– Hai già fatto programmi per il tempo che trascorrerai sul Pianeta?
+“Devo tenere d’occhio uno che ha ammazzato una persona, ma non può andare in carcere perché altrimenti i ricconi satellitari si spaventano”. 
+Ovviamente non lo disse.
+– Mi sono iscritta a un corso di storia all’Università.
+– E da quando ti interessi di storia?
+– Beh… non da molto… un’amica mi ha prestato un libro…
+– Non me la racconti giusta. Non è che ti sei iscritta per tener d’occhio qualcuno che ti interessa?
+“Non sei così lontana dalla verità, mamma. Solo che non devo tenere d’occhio uno come pensi tu. Oppure, quello che frequenta le lezioni lo terrei pure d’occhio in quel modo, ma sono qui sul Pianeta per controllare il fratello”.
+– Forse… – si limitò a rispondere Angela.
+– Mmh… Brava figlia mia, trovati un bravo planetario. Con tutto il tempo che passi sul Satellite ho sempre il terrore che tu cada nelle grinfie di un lobotomizzato e finisca per farti modificare il cervello anche tu, Dio ne scampi.
+“Anche se volessi, i controlli che fanno prima di autorizzare unioni miste mi farebbero in fretta passare la voglia”.
+– Tranquilla mamma, non mi metterò con un Satellitare.`
             }
         };
 
         const totalChapters = Object.keys(chapters).length;
+
+        // Converte *testo* in <em>testo</em> e **testo** in <strong>testo</strong> (mantenendo anche eventuali tag HTML già presenti come <i> o <small>)
+        function formatInlineMarkup(str) {
+            return str
+                .replace(/\*\*(.+?)\*\*/g, '<strong class="text-white font-semibold">$1</strong>')
+                .replace(/\*(.+?)\*/g, '<em class="italic text-slate-200">$1</em>');
+        }
 
         function switchChapter(num) {
             const chap = chapters[num];
@@ -475,15 +593,47 @@ Inserimento del progetto nell’ambito del Protocollo AB001;
                 `;
             }
 
-            // Converte automaticamente ogni riga a capo in un paragrafo <p>
+            // Apply typography style based on chapter type
+            const styleType = chap.style || 'standard';
             const paragraphsHtml = chap.text
                 .split('\n')
                 .map(line => line.trim())
                 .filter(line => line.length > 0)
-                .map(line => `<p>${line}</p>`)
+                .map(line => {
+                    if (line.startsWith('<small>') && line.endsWith('</small>')) {
+                        return `<p class="font-mono text-xs uppercase tracking-wider text-slate-400 border-b border-white/10 pb-4 mb-5">${line.replace(/<\/?small>/g, '')}</p>`;
+                    }
+                    return `<p>${formatInlineMarkup(line)}</p>`;
+                })
                 .join('');
 
-            container.innerHTML = `<h3 class="font-display font-bold text-xl sm:text-2xl text-white mb-4">${chap.title}</h3>` + paragraphsHtml;
+if (styleType === 'mono') {
+    container.className = "space-y-4 text-slate-300 text-base sm:text-lg leading-relaxed font-sans max-w-3xl mx-auto";
+    container.innerHTML = `
+        <h3 class="font-display font-bold text-xl sm:text-2xl text-white mb-4">${chap.title}</h3>
+        <div class="bg-night/60 border border-white/10 rounded-xl p-6 sm:p-8 font-mono text-slate-200 text-sm sm:text-base leading-relaxed space-y-4">
+            ${paragraphsHtml}
+        </div>
+    `;
+} else if (styleType === 'newspaper') {
+                container.className = "space-y-4 text-slate-300 text-base sm:text-lg leading-relaxed font-sans max-w-3xl mx-auto";
+                const headlineHtml = chap.headline 
+                    ? `<h4 class="font-serifNews font-bold text-2xl sm:text-3xl text-white tracking-tight mt-1">${chap.headline}</h4>` 
+                    : '';
+                container.innerHTML = `
+                    <h3 class="font-display font-bold text-xl sm:text-2xl text-white mb-4">${chap.title}</h3>
+                    <div class="bg-[#111726] border-y-2 border-white/25 px-6 sm:px-9 py-7 shadow-inner font-serifNews text-slate-200 text-base sm:text-[17px] leading-relaxed space-y-4">
+                        <div class="pb-1">
+                            <span class="font-mono text-xs uppercase tracking-[0.25em] text-amberGlow">PLANETA NEWS // SEZIONE SPORT</span>
+                            ${headlineHtml}
+                        </div>
+                        ${paragraphsHtml}
+                    </div>
+                `;
+            } else {
+                container.className = "space-y-4 text-slate-300 text-base sm:text-lg leading-relaxed font-sans max-w-3xl mx-auto";
+                container.innerHTML = `<h3 class="font-display font-bold text-xl sm:text-2xl text-white mb-4">${chap.title}</h3>` + paragraphsHtml;
+            }
 
             // Reset scroll position and progress bar on chapter change
             scrollBox.scrollTop = 0;
